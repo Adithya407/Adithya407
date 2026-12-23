@@ -2,7 +2,7 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # runs every day at midnight UTC
+    - cron: "17 0 * * *"  # daily at 00:17 UTC (GitHub delays jobs queued on the hour)
   workflow_dispatch:        # allows manual trigger from Actions tab
   push:
     branches:
@@ -11,19 +11,26 @@ on:
 permissions:
   contents: write
 
+# If runs overlap, only the newest one publishes
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
+      # Ice-blue squares and a coral snake, matching the README accent colours.
+      # color_dots runs from no contributions to most contributions.
       - name: Generate Snake SVG
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Adithya407
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#E5484D&color_dots=#EBEDF0,#B6DCFF,#6CB6FF,#2F81F7,#0A3F8F
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF6B6B&color_dots=#161B22,#0C2D5A,#1553A6,#2F81F7,#A5D6FF
 
       - name: Push Snake SVGs to output branch
         uses: peaceiris/actions-gh-pages@v4

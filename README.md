@@ -33,10 +33,12 @@
 <table>
   <tr>
     <td>
-      <b>SAR + MSI Fusion Pipeline</b><br/>
-      A SAR-guided deep learning framework to super-resolve multispectral imagery using CNNs or Transformers. Learns cross-domain correlations between radar backscatter and optical reflectance. Uses InSAR-derived DEMs for 3D terrain reconstruction.<br/><br/>
-      <b>Pipeline:</b> SAR Preprocessing → MSI Preprocessing → Coregistration → InSAR/DEM Generation → Feature Extraction → DL Fusion + Super-Resolution → 3D Reconstruction → Downstream Classification → Validation<br/><br/>
-      <b>Applications:</b> Urban mapping · Infrastructure monitoring · Land-cover classification · Post-disaster assessment
+      <b>🏔️ <a href="https://github.com/Adithya407/Glacier-Rock-Mapping-and-GLOF-Susceptibility-Assessment-in-the-Himalayas">Glacier Rock Mapping and GLOF Susceptibility Assessment in the Himalayas</a></b><br/>
+      A team research project working toward an early-warning system for Glacial Lake Outburst Floods (GLOFs) and rock-ice avalanches. The aim is to map glacial lakes and unstable slopes from SAR and optical satellite data, including slopes that can fail with no lake involved.<br/><br/>
+      <b>Planned pipeline:</b> SAR + Optical + DEM Ingestion → Glacial Lake Inventory → Lake &amp; Slope Susceptibility → Future Lake Prediction → Downstream Connectivity &amp; Exposure → Ranked Watchlist → Satellite Monitoring → Seismic &amp; River-Gauge Detection → Advisories to Authorities<br/><br/>
+      <b>Data:</b> NISAR · Sentinel-1/2 · Landsat · Copernicus DEM · ICIMOD &amp; RGI inventories · ERA5-Land<br/><br/>
+      <b>Validation case:</b> August 2026 Langtang Lirung rock-ice avalanche<br/><br/>
+      <b>Status:</b> System design and literature review
     </td>
   </tr>
 </table>
@@ -102,7 +104,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adithya407/Adithya407/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adithya407/Adithya407/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Adithya407/Adithya407/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Animated snake eating the squares of my GitHub contribution graph" width="100%" src="https://raw.githubusercontent.com/Adithya407/Adithya407/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
 
