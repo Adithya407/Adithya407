@@ -22,6 +22,11 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: Check out the enhancer script
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
       # Ice-blue squares and a coral snake, matching the README accent colours.
       # color_dots runs from no contributions to most contributions.
       - name: Generate Snake SVG
@@ -31,6 +36,10 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#E5484D&color_dots=#EBEDF0,#B6DCFF,#6CB6FF,#2F81F7,#0A3F8F
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF6B6B&color_dots=#161B22,#0C2D5A,#1553A6,#2F81F7,#A5D6FF
+
+      # Adds the growing body, turning head, score and pop-ups
+      - name: Enhance Snake SVG
+        run: python3 .github/scripts/enhance_snake.py dist/*.svg
 
       - name: Push Snake SVGs to output branch
         uses: peaceiris/actions-gh-pages@v4

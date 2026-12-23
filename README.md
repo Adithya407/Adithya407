@@ -17,8 +17,9 @@
 
 > *B.Tech Electronics & Communication Engineering · Amrita Vishwa Vidyapeetham, Coimbatore · Batch S4-ECE-B1*
 
-- 🔭 Currently building a **SAR-guided Deep Learning Framework for Multispectral Super-Resolution & 3D Terrain Reconstruction** — using CNNs/Transformers to fuse SAR backscatter with optical reflectance, InSAR-derived DEMs, and produce spatially enhanced 3D multispectral outputs. And working on a method to covert the HDF5 file format to a .SAFE format for processing NISAR data on ESA SNAP tool.
-- 🌱 Actively learning **Linux, Machine Learning, Image Processing, VLSI, Communications System & GATE prep**
+- 🔭 Currently working on **Himalayan glacial lake and slope hazard mapping**: a team project using SAR and optical satellite data to build toward an early-warning system for Glacial Lake Outburst Floods (GLOFs)
+- 🛰️ Also exploring **SAR-guided multispectral super-resolution and 3D terrain reconstruction** with CNNs/Transformers, and a way to convert NISAR data from HDF5 to .SAFE so it can be processed in ESA SNAP
+- 🌱 Actively learning **Linux, Machine Learning, Image Processing, VLSI, Communication Systems & GATE prep**
 - 🎯 Long-term goal: **GATE → M.Tech (IIT/IISc, Remote Sensing / Radar) → ISRO**
 - 👯 Looking to collaborate on **Signal Processing and Machine Learning projects**
 - 🤝 Seeking help with **CNN/Transformer-based multimodal deep learning in MATLAB**
